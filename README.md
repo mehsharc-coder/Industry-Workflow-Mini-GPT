@@ -11,13 +11,13 @@ The implementation includes synthetic dataset generation, character-level tokeni
 Unlike conventional chatbot projects that rely on pretrained LLM APIs, this project demonstrates how a small language model can be architected and trained from randomly initialized weights.
 
 
-Why this name?
-
+**Why this name?
+**
 - Industry Workflow: Communicates its practical application in industry-related administrative workflows.
 - Mini-GPT: Identifies the underlying GPT-style architecture.
 - Trained from Scratch: Highlights the technical achievement.
 - Multi-domain: Demonstrates its flexibility across three industries.
 -
-- Technologies: Python, PyTorch, Transformers, Gradio, Pandas, Matplotlib and Google Colab.
+- **Technologies: **Python, PyTorch, Transformers, Gradio, Pandas, Matplotlib and Google Colab.
 
-Note: This is an educational prototype, not a production-ready language model or a system for medical or financial decision-making.
+**Note: **This is an educational prototype, not a production-ready language model or a system for medical or financial decision-making.
